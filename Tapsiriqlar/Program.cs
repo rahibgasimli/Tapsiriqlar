@@ -97,3 +97,139 @@
 //        break;
 //}
 #endregion
+
+//Console.WriteLine("Birinci ededi daxil edin");
+//int a = int.Parse(Console.ReadLine());
+//Console.WriteLine("Ikinci ededi daxil edin");
+//int b = int.Parse(Console.ReadLine());
+//bool isOnline = a > b;
+//if(isOnline)
+//{
+//    Console.WriteLine("User online");
+//} else
+//{
+//    Console.WriteLine("Not online");
+//}
+
+//int t = Convert.ToInt32(Console.ReadLine());
+//int age = t;
+//bool isAdult = age >= 18;
+//Console.WriteLine(isAdult ? "Adult" : "Not adult");
+
+//int a = 5;
+//int b = 5;
+//bool beraberdirmi = a == b;
+//Console.WriteLine(beraberdirmi ? "Beraberdir" : "Berarber deyil");
+
+//int a = int.Parse(Console.ReadLine());
+//int b = 5;
+//Console.WriteLine(a > b ? "A boyukdur" : "B boyukdur");
+
+//int number = int.Parse(Console.ReadLine());
+//bool musbetdir = number > 0;
+//if (musbetdir)
+//{
+//    Console.WriteLine("Musbetdir");
+//}
+//else
+//{
+//    Console.WriteLine("Menfidir");
+//}
+
+//bool hasTicket = true;
+//bool hasMoney = true;
+
+//if (hasTicket && hasMoney)
+//{
+//    Console.WriteLine("Daxil ola biler");
+//} else
+//{
+//    Console.WriteLine("Daxil ola bilmez");
+//}
+
+//bool isStudent = true;
+//Console.WriteLine(!isStudent);
+
+//int x = int.Parse(Console.ReadLine());
+//Console.WriteLine(30 >= x && x >= 20 ? "intervaldadir" : "intervalda deyil");
+
+//int temp = int.Parse(Console.ReadLine());
+//Console.WriteLine(temp > 30 ? "Istidir" : "Soyuqdur");
+
+//bool isTeacher = false;
+//bool isDirector = true;
+
+//if(isTeacher || isDirector)
+//{
+//    Console.WriteLine("Daxil ola biler");
+//}
+//else
+//{
+//    Console.WriteLine("Daxil ola bilmez");
+//}
+
+//char herf = Convert.ToChar(Console.ReadLine().ToUpper());
+//if (herf == 'A')
+//{
+//    Console.WriteLine("Dogru herf");
+//} else
+//{
+//    Console.WriteLine("Yanlish herf");
+//}
+
+//char herf = 'E';
+//char[] saitler = { 'A', 'E', 'I', 'O', 'U' };
+//if (Array.Exists(saitler, h => h == herf))
+//{
+//    Console.WriteLine("Saitdir");
+//}
+//else
+//{
+//    Console.WriteLine("Samitdir");
+//}
+
+//char herf = 'A';
+//Console.WriteLine(char.IsUpper(herf) ? char.ToLower(herf) : herf);
+
+//char herf = 'm';
+
+//if (char.IsLower(herf))
+//{
+//    Console.WriteLine(char.ToUpper(herf));
+//}
+
+//char c = '7';
+//int number = (int)c;
+//Console.WriteLine(number);
+
+//char a = 'A';
+//char a2 = 'A';
+
+//if(a == a2)
+//{
+//    Console.WriteLine("Eynidir");
+//}
+//else
+//{
+//    Console.WriteLine("Eyni deyil");
+//}
+
+//int age = 20;
+//char gender = 'M';
+
+//if (age >= 18 && gender == 'M')
+//{
+//    Console.WriteLine("Yetkin kishi");
+//}
+
+char c = '3';
+
+if (char.IsDigit(c))
+{
+    Console.WriteLine("Digit");
+
+}
+else
+{
+    Console.WriteLine("Reqem deyil");
+}
